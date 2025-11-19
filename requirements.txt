@@ -1,13 +1,25 @@
 
 ### File: requirements.txt
 
-fastapi
-uvicorn
-bip39
-stellar-sdk
-bip-utils
-jinja2
-httpx
-pydantic
+# Web framework and server
+fastapi==0.115.2
+uvicorn==0.31.1
+gunicorn==23.0.0
 
+# Form handling
+python-multipart==0.0.9
 
+# Templates (Jinja2 for HTML rendering)
+jinja2==3.1.4
+
+# Stellar SDK (for Pi Network transactions)
+stellar-sdk==11.1.0
+
+# Async support
+aiohttp==3.10.5
+
+# Environment management (optional but helpful)
+python-dotenv==1.0.1
+
+# Typing and validation
+pydantic==2.9.2
